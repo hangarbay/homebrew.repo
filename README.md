@@ -1,5 +1,7 @@
 # HangarBay Homebrew Tap
 
+[![Build](https://github.com/hangarbay/homebrew.repo/actions/workflows/ci.yml/badge.svg)](https://github.com/hangarbay/homebrew.repo/actions/workflows/ci.yml)
+
 Install HangarBay command-line tools on macOS with Homebrew:
 
 ```sh
