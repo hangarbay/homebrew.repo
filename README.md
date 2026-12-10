@@ -3,7 +3,7 @@
 Install HangarBay command-line tools on macOS with Homebrew:
 
 ```sh
-brew tap hangarbay/tap
+brew tap hangarbay/homebrew.repo
 brew install hunk-mcp
 brew install ascii
 ```
