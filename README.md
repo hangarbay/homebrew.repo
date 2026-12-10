@@ -1,13 +1,13 @@
 # HangarBay Homebrew Tap
 
-[![Build](https://github.com/hangarbay/homebrew.repo/actions/workflows/ci.yml/badge.svg)](https://github.com/hangarbay/homebrew.repo/actions/workflows/ci.yml)
+[![Homebrew formulas](https://img.shields.io/badge/Homebrew-formulas-FBB040?logo=homebrew&logoColor=white)](https://github.com/hangarbay/homebrew.repo/tree/main/Formula)
 
 Install HangarBay command-line tools on macOS with Homebrew:
 
 ```sh
-brew tap hangarbay/homebrew.repo
-brew install hunk-mcp
-brew install ascii
+brew tap hangarbay/homebrew.repo https://github.com/hangarbay/homebrew.repo.git
+brew install hangarbay/homebrew.repo/hunk-mcp
+brew install hangarbay/homebrew.repo/ascii
 ```
 
 Formulas are published automatically when the corresponding project creates a GitHub release. Source code and Linux RPM packages are published in each project's GitHub Releases:
