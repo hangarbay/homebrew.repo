@@ -5,21 +5,21 @@
 class Chunk < Formula
   desc "Terminal code review where you and your agent work the same diff"
   homepage "https://github.com/hangarbay/chunk"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hangarbay/chunk/releases/download/v0.2.0/chunk-v0.2.0-darwin-amd64.tar.gz"
-      sha256 "24e36e58e64a372af7f9467b10f8f005d5a2b6ffa73bb0088e5009c99b294696"
+      url "https://github.com/hangarbay/chunk/releases/download/v0.3.0/chunk-v0.3.0-darwin-amd64.tar.gz"
+      sha256 "33bd9570677f81da252739404ca76e45af3ba1d4c8f7c7b34318e015c6389c6a"
 
       define_method(:install) do
         bin.install "chunk"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hangarbay/chunk/releases/download/v0.2.0/chunk-v0.2.0-darwin-arm64.tar.gz"
-      sha256 "318f287d67304d1a84618df97230297963ffb08b499d1f77d39757e594bc2323"
+      url "https://github.com/hangarbay/chunk/releases/download/v0.3.0/chunk-v0.3.0-darwin-arm64.tar.gz"
+      sha256 "338b3b7b054c33614a90ab5396d504d576c363ccb0bd71ce31ae2c8c64ed114a"
 
       define_method(:install) do
         bin.install "chunk"
@@ -29,15 +29,15 @@ class Chunk < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hangarbay/chunk/releases/download/v0.2.0/chunk-v0.2.0-linux-amd64.tar.gz"
-      sha256 "e9d4078f3173550830ea592d76c903cef9ce70ff506ce9b7564d091d407ca854"
+      url "https://github.com/hangarbay/chunk/releases/download/v0.3.0/chunk-v0.3.0-linux-amd64.tar.gz"
+      sha256 "dbffae85cae69c165bc96937379e99e1630d6eee2b40926cf58c314cdf70c93e"
       define_method(:install) do
         bin.install "chunk"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hangarbay/chunk/releases/download/v0.2.0/chunk-v0.2.0-linux-arm64.tar.gz"
-      sha256 "db3843914de4c094c55a1b092f7963a740c84c045ae2ff4606f822c58ffe06b0"
+      url "https://github.com/hangarbay/chunk/releases/download/v0.3.0/chunk-v0.3.0-linux-arm64.tar.gz"
+      sha256 "8590c08e9c60272e6af8309eff514707445427ffa209dbafa7e364b2ff3dda5a"
       define_method(:install) do
         bin.install "chunk"
       end
