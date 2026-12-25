@@ -5,20 +5,20 @@
 class Ascii < Formula
   desc "Validate ASCII-lang software specifications"
   homepage "https://github.com/hangarbay/ascii.lang"
-  version "0.2.0"
+  version "0.3.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/hangarbay/ascii.lang/releases/download/v0.2.0/ascii-v0.2.0-darwin-amd64.tar.gz"
-      sha256 "e908e109092eccc415e768b9f1bec8b5abbb5bf65bb1d565b347dc1084f00fa6"
+      url "https://github.com/hangarbay/ascii.lang/releases/download/v0.3.0/ascii-v0.3.0-darwin-amd64.tar.gz"
+      sha256 "8c831c2b9a5de287b31299962e299c80cf52c59dd770900849f4827e0a6f6d1b"
 
       define_method(:install) do
         bin.install "ascii"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/hangarbay/ascii.lang/releases/download/v0.2.0/ascii-v0.2.0-darwin-arm64.tar.gz"
-      sha256 "4ca60dfc46078506d1d2c9a959fd992568d10af948eb93aa6925a13ec5507c96"
+      url "https://github.com/hangarbay/ascii.lang/releases/download/v0.3.0/ascii-v0.3.0-darwin-arm64.tar.gz"
+      sha256 "e547ce368b34dd54f7488f555c77eaacb66be16af79e959a708e14a50d632da7"
 
       define_method(:install) do
         bin.install "ascii"
@@ -28,15 +28,15 @@ class Ascii < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hangarbay/ascii.lang/releases/download/v0.2.0/ascii-v0.2.0-linux-amd64.tar.gz"
-      sha256 "924c6331f0884a503fc78c88e47ee9fdcce3722fdf11139f48edfa743dc43126"
+      url "https://github.com/hangarbay/ascii.lang/releases/download/v0.3.0/ascii-v0.3.0-linux-amd64.tar.gz"
+      sha256 "30eb0fac7b99f37640908ac3aee7c448cd11323961e7ee0a4df8d0d61f485910"
       define_method(:install) do
         bin.install "ascii"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/hangarbay/ascii.lang/releases/download/v0.2.0/ascii-v0.2.0-linux-arm64.tar.gz"
-      sha256 "0a9ba88264026619ecb1b6fe3789df7aa5c71c3a43ef32ac2deda84ea805b21f"
+      url "https://github.com/hangarbay/ascii.lang/releases/download/v0.3.0/ascii-v0.3.0-linux-arm64.tar.gz"
+      sha256 "0e8f565bcd8220bcf1bf2aaca53529d2b53dc6fd5c1caebabc0152e62ee40045"
       define_method(:install) do
         bin.install "ascii"
       end
